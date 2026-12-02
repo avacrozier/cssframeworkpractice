@@ -1,8 +1,7 @@
 :root {
-    --myTurquoise: #B6DFD5;
-    --myPink: #FF4F79;
-    --myLilac:#EBF1FF;
-    --myOrange:#FF6F36;
+    --myTurquoise: #D9FCF3;
+    --myPink: #D6003A;
+    --myLilac:#E6DCE5;
     --myGray: #4C5B61;
 }
 
@@ -18,12 +17,13 @@ Prompt: Help me center the card-title and card-text, and crop the card-img to be
 .card-img-overlay {
     display: flex;
     flex-direction: column;
-    justify-content: top;
+    justify-content: start;
     align-items: end;
     color: var(--myPink);
     font-weight: 700;
     padding-top: 75px;
     padding-left: 15px;
+    background: color-mix(in srgb, white 25%, transparent);
 }
 
 .card-img-top {
@@ -44,7 +44,7 @@ main .card {
     margin: 30px;
     /* Width standardized using Copilot */
     width: 18rem;
-    height: 400px;
+    min-height: 400px;
     flex: 0 0 18rem;
     background-color: var(--myTurquoise);
     color: var(--myPink);
@@ -62,7 +62,7 @@ main{
 #blooms {
     margin-top: 30px;
     font-size: 35px;
-    color: var(--myOrange);
+    color: var(--myPink);
 }
 
 #flexOrganizer {
@@ -79,6 +79,10 @@ main{
         flex-direction: column;
         flex-wrap: nowrap;
     }
+
+    .card-img-overlay {
+    background: color-mix(in srgb, white 55%, transparent);
+}
 
     main .card {
         margin: 15px;
