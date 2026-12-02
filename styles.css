@@ -1,0 +1,86 @@
+:root {
+    --myTurquoise: #B6DFD5;
+    --myPink: #FF4F79;
+    --myLilac:#EBF1FF;
+    --myOrange:#FF6F36;
+    --myGray: #4C5B61;
+}
+
+/* .card-img, .card-img-overlay, and .card-title, .card-text override rules were written using Copilot to fix formatting
+
+Prompt: Help me center the card-title and card-text, and crop the card-img to be 400px tall. the text should also be at minimum 35px */
+
+.card-img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.card-img-overlay {
+    display: flex;
+    flex-direction: column;
+    justify-content: top;
+    align-items: end;
+    color: var(--myPink);
+    font-weight: 700;
+    padding-top: 75px;
+    padding-left: 15px;
+}
+
+.card-img-top {
+    aspect-ratio: 5/4;
+    object-fit: cover;
+}
+
+.card-title {
+    font-size: 30px;
+}
+
+.card-text {
+    font-size: 18px;
+}
+
+main .card {
+    border-radius: 10px;
+    margin: 30px;
+    /* Width standardized using Copilot */
+    width: 18rem;
+    height: 400px;
+    flex: 0 0 18rem;
+    background-color: var(--myTurquoise);
+    color: var(--myPink);
+    font-weight: 500;
+}
+
+main{
+    background-color: var(--myLilac);
+    color: var(--myGray);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#blooms {
+    margin-top: 30px;
+    font-size: 35px;
+    color: var(--myOrange);
+}
+
+#flexOrganizer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Stacking cards media query added with Copilot */
+
+@media (max-width: 767.98px) {
+    main {
+        flex-direction: column;
+        flex-wrap: nowrap;
+    }
+
+    main .card {
+        margin: 15px;
+    }
+}
